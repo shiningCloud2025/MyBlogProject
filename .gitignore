@@ -1,5 +1,5 @@
 # 本地配置（含密钥等，不提交）
-configs/
+configs/config.toml
 
 # Go
 *.exe
